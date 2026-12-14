@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff5f5;
+}
+
+.header {
+    background-color: #440808; 
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: color 0.3s ease; 
+}
+
+.nav a:hover {
+    color: #ff0000; 
+}
+
+.hero {
+    background-color: #ffdcdc; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    margin-bottom: 30px;
+}
+.hero-content {
+    background-color: #f7b7b7;
+    padding: 20px;
+    border-radius: 15px;
+    padding-top: 60px ;
+    padding-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    color: #ff5454;
+    margin-bottom: 10px;
+}
+.text2 {
+    color: #ffffff;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.text {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+.imga {
+    margin-right: 50px;
+    border-radius: 15px;
+}
+
+.btn {
+    background-color: #4d0606;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+    background-color: #ff0000; 
+}
+
+
+
+.smert {
+    padding: 0 40px 40px 40px;
+}
+
+.smert h2 {
+    color: #440101;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center; 
+    background-color: #ffe7e7;
+    border-radius: 15px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; 
+}
+
+.card {
+    background-color: #ffdede;
+    flex: 1; 
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 4px 10px rgb(252, 5, 5); 
+}
+
+.card h3 {
+    color: #b41d1d;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #a11d1d;
+    font-size: 15px;
+}
+
+.footer {
+    background-color: #460000;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    margin-top: 20px;
+}
